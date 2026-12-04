@@ -12,7 +12,7 @@ A small online shop for volleyballs, built as a database project in the course *
 ## Tech
 - **Backend:** PHP, Laravel, Eloquent ORM
 - **Database:** PostgreSQL (relational schema with users, products, shopping carts and orders)
-- **Frontend:** Blade templates, Vite
+- **Frontend:** Blade templates, Bootstrap
 
 ## Screenshots
 **Product catalog**
